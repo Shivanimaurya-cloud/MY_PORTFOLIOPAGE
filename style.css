@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f6f9;
+  color: #333;
+  padding: 0 20px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 10px;
+  background: linear-gradient(135deg, #6c63ff, #48c6ef);
+  color: white;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+header img {
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-top: 10px;
+}
+
+
+main section {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  max-width: 900px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #6c63ff;
+  border-left: 5px solid #48c6ef;
+  padding-left: 10px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+ul, ol {
+  margin-left: 20px;
+  padding-left: 15px;
+}
+
+ul li, ol li {
+  margin: 6px 0;
+}
+
+#projects article {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-left: 4px solid #6c63ff;
+  background: #f9f9ff;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background: #222;
+  color: white;
+  border-radius: 12px;
+}
+
+footer a {
+  color: #48c6ef;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer h4 {
+  margin-top: 10px;
+  font-weight: normal;
+  font-size: 0.9rem;
+}
